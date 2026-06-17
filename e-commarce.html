@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Food E-Commerce</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="e-commarce.css">
+</head>
+<body>
+  <header>
+    <button class="menu-toggle" aria-label="Toggle Menu">☰</button>
+    <div class="navbar">
+      <div class="navbar-logo">🍽️ Divine<span class="logo">Dishes</span></div>
+      <div class="navbar-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#offers">Offers</a>
+        <a href="#about">About</a>
+        <div class="dropdown">
+          <button class="dropdown-btn">More ▼</button>
+          <div class="dropdown-content">
+            <a href="#profile">Profile</a>
+            <a href="#orders">Orders</a>
+            <a href="#contact">Contact</a>
+            <a href="#help">Help</a>
+            <a href="#faq">FAQ</a>
+            <a href="#feedback">Feedback</a>
+          </div>
+          <!-- Add inside your header or navbar -->
+<button id="dark-mode-toggle" style="margin-left:1rem;background:#222;color:#fff;border:none;padding:0.5rem 1rem;border-radius:8px;cursor:pointer;">
+  🌙 Dark Mode
+</button>
+        </div>
+        <div id="cart" title="View Cart">
+          🛒
+          <span id="cart-count">0</span>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="popup-slide" id="popup-slide">
+    <span id="popup-msg"></span>
+    <button class="close-btn" onclick="hidePopup()">×</button>
+  </div>
+  <div class="slider-popup" id="slider-popup">
+    <span id="slider-popup-msg"></span>
+    <button class="close-btn" onclick="hideSliderPopup()">×</button>
+  </div>
+  <main id="main-content"></main>
+  <footer>
+    &copy; 2025 Divine Dishes. All rights reserved.
+  </footer>
+  <script src="e-commarce.js"></script>
+</body>
+</html>
